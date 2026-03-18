@@ -1,5 +1,3 @@
-# 🛠️ Architecture Technique
-
 Cette page détaille les choix technologiques et la logique algorithmique utilisés dans le projet **Crazy Hamster**. L'objectif était de créer une application robuste, légère et performante sans aucune dépendance externe.
 
 ---
@@ -57,7 +55,3 @@ Le **Zen Timer** utilise la puissance du moteur de rendu du navigateur via les *
 * **Pointer Events** : Utilisation de l'API `PointerEvents` pour unifier le support de la souris et du tactile.
 * **Passive Listeners** : Les écouteurs d'événements sont optimisés pour ne pas bloquer le défilement principal (scrolling) du navigateur.
 * **Viewport Locking** : Utilisation de `touch-action: none` et de scripts d'interception pour neutraliser les comportements natifs mobiles qui nuisent à l'expérience de jeu (zoom accidentel).
-
----
-
-### Souhaites-tu que je termine par la page "Guide de Déploiement" pour automatiser ton flux de travail sur GitHub Pages ?
