@@ -1,5 +1,3 @@
-# 📖 Guide de l'Utilisateur
-
 Bienvenue dans l'univers de **Crazy Hamster**. Cette suite d'applications a été conçue pour offrir une expérience fluide, que vous soyez sur un ordinateur de bureau ou en déplacement avec votre appareil mobile.
 
 ---
