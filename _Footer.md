@@ -1,7 +1,6 @@
----
 <p align="center">
-  <b>Crazy Hamster Project</b> • Créé avec passion 🐹<br>
-  <i>"Simplicité, Performance et Bien-être"</i>
+  <b>Crazy Hamster Project</b><br>
+  Créé avec des graines de tournesol 🌻 🐹 Créé à la force des pattes 🐾 🐹 Créé sans aucun framework 🍦 🐹 Créé avec du JavaScript pur ⚡ 🐹 Créé un pas à la fois 🚶 🐹 Créé dans un esprit Zen 🧘 🐹 Créé entre deux tours de roue 🎡
 </p>
 
 <p align="center">
@@ -13,5 +12,5 @@
 </p>
 
 <p align="center">
-  <small>Dépôt GitHub officiel © 2026</small>
+  <small>Dépôt GitHub officiel • 2026</small>
 </p>
